@@ -16,9 +16,7 @@ import { fileURLToPath } from 'node:url';
 //import hbs from 'hbs';
 // Se importan las rutas de la aplicación
 //importando wiston
-import { homeRouter, diagRouter} from '#routes/index.js';
-// eslint-disable-next-line import-x/no-rename-default
-import usersRouter from '#routes/users.js';
+import addRoutes from "#routes/index.js";
 //importando el registrador del helper de vite
 //import { registerViteHelper } from './lib/vite.js';
 // Crear objeto de debug
@@ -56,12 +54,7 @@ app.use(express.static(path.join(__dirname, '..', 'public')));
 // Registramos las rutas
 //debug(" 🛤️ Registrando rutas")
 logger.debug('🖼 Registramos las rutas');
-app.use('/', homeRouter);
-// Se enruta solo si estamos en modo dev
-if (process.env.NODE_ENV !== 'production') {
-  app.use("/", diagRouter);
-}
-app.use('/users', usersRouter);
+addRoutes(app);
 
 // Catch 404 y enviar al manejador de errores
 app.use((req, res, next) => {
