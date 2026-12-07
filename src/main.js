@@ -1,5 +1,6 @@
-//Importando los estilos de la pagina
-import './style/main.css';
+// Punto de entrada principal para Vite
+// Importar estilos
+import "./style/main.css";
 
-//Imprimiendo en consola 
-console.warn('🎉 VITE ⚡ + EXPRESS 🚂 Working');
+
+// Tu código JavaScript aquí

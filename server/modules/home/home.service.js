@@ -1,3 +1,3 @@
 export default function getHomeViewModel() {
-  return { title: 'SILAMAMI' };
+    return { title: "✍️ ProjNotes" };
 }

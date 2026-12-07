@@ -14,6 +14,8 @@ export default function configureHandlebars(app) {
   const exphbs = createHbsEngine({
     extname: '.hbs',
     defaultLayout: 'main',
+    layoutsDir: path.join(__dirname, '..', 'views', 'layouts'),
+
   });
 
   //registrando el helper de vite

@@ -1,10 +1,23 @@
-<h1 class ="text-3xl font-bold underline">{{title}}</h1>
 
-<p>Welcome to {{title}}</p>
+<div class="view-spacing">
+    <h1 class="text-5xl font-bold">
+        {{title}}
+    </h1>
 
-<p> Counter: {{Counter}}</p>
+    <p class="mt-4">
+        Una app para escribir tus ideas de proyectos y
+        organizarlas de manera eficiente.
+    </p>
 
-<button class="bg-teal-500 text-white nt-3 px-4 py-2 rounded"> Click me</button>
-{{#each numbers}}
-✨<p> Te mando un 💋💋💋 en el yoyopo</p>
-{{/each}}
+    <p class="mt-4">
+        Welcome to {{title}}
+    </p>
+
+    <p class="mt-4">
+        Counter: {{Counter}}
+    </p>
+
+    {{#each numbers}}
+        <p>✨ Te mando un 💋💋💋 en el yoyopo</p>
+    {{/each}}
+</div>
