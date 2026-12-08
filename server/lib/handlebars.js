@@ -15,7 +15,7 @@ export default function configureHandlebars(app) {
     extname: '.hbs',
     defaultLayout: 'main',
     layoutsDir: path.join(__dirname, '..', 'views', 'layouts'),
-
+    partialsDir: path.join(__dirname, '..', 'views', 'partials'),
   });
 
   //registrando el helper de vite

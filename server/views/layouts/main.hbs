@@ -1,39 +1,25 @@
-
 <!DOCTYPE html>
-<html>
+<html data-theme="cupcake" lang="es">
   <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{title}}</title>
-
-    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-    <link rel="shortcut icon" href="/favicon-16x16.png" type="image/png" />
-    <link rel="shortcut icon" href="/favicon-32x32.png" type="image/png" />
-
-    {{!-- Carga de estilos y scripts --}}
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     {{{viteAssets}}}
   </head>
+  <body class="min-h-screen">
+    <div class="drawer">
+      <input id="mobile-drawer" type="checkbox" class="drawer-toggle" />
 
-  <body>
-    <!-- Barra de navegación -->
-    <nav class="navbar bg-primary text-primary-content shadow-md">
-      <div class="navbar-start">
-        <a href="/" class="btn btn-ghost gap-2">
-          <img src="/favicon-32x32.png" alt="Logo" class="h-8 w-8" />
-          <span class="text-xl font-bold tracking-wide">DWSSR</span>
-        </a>
+      <div class="drawer-content flex flex-col min-h-screen">
+        {{> _navbar}}
+
+        <main class="flex-1 p-8">
+          {{{body}}}
+        </main>
       </div>
 
-      <div class="navbar-end">
-        <ul class="menu menu-horizontal px-1 gap-1">
-          <li><a href="#" class="hover:text-accent font-medium">Oper 1</a></li>
-          <li><a href="#" class="hover:text-accent font-medium">Oper 2</a></li>
-          <li><a href="#" class="hover:text-accent font-medium">Oper 3</a></li>
-        </ul>
-      </div>
-    </nav>
-
-    <!-- Contenido principal -->
-    <main class="p-8">
-      {{{body}}}
-    </main>
+      {{> _mobNavbar}}
+    </div>
   </body>
 </html>
