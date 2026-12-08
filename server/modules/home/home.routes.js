@@ -1,13 +1,15 @@
 import express from 'express';
-//importando la accion que quiero enrutar
-import renderHome from './home.controller.js';
+import { renderHome, about } from './home.controller.js'; //⭐
 
-//creando un enrutador de esprexx
-const homeRouter = express.Router();
+const router = express.Router();
 
-//enrutando action methods del controlador home
+// Enrutamos
+// GET '/'
+// GET '/home'
+// GET '/index
+router.get(['/', '/home', '/index'], renderHome);
 
-//reponde aun get de la raiz
-homeRouter.get('/', renderHome);
+// GET '/about' - Muestra la página de información
+router.get('/about', about);
 
-export default homeRouter;
+export default router;
